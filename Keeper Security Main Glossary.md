@@ -151,6 +151,6 @@
 | SSO Connect On-Prem | — | — | — | — | Yes | — | — |
 | time-limited access | — | — | — | — | — | — | acesso com tempo limitado |
 | Workforce Passwords | Workforce Passwords is a product by BeyondTrust (an add-on module). | — | — | — | Yes | — | — |
-| Zero Trust Network Access | — | — | — | — | — | Networking/security term; acronym retained | Acesso à rede zero-trust |
+| Zero-Trust Network Access | — | — | — | — | — | Networking/security term; acronym retained | Acesso à rede zero-trust |
 | Zero Standing Privilege | — | — | — | — | — | — | Privilégio permanente zero |
-| Zero Trust Network Access (ZTNA) | — | — | — | — | — | Networking/security term; acronym retained | Acesso à rede zero-trust (ZTNA) |
+| Zero-Trust Network Access (ZTNA) | — | — | — | — | — | Networking/security term; acronym retained | Acesso à rede zero-trust (ZTNA) |
