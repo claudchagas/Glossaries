@@ -73,6 +73,7 @@
 | international aviation standards | — | — | — | — | — | — | padrões internacionais de aviação |
 | International flight | — | — | — | — | — | — | voo internacional |
 | itinerary | — | — | — | — | — | — | itinerário |
+| Lost Baggage Protection | — | — | — | — | — | — | Proteção contra bagagem perdida |
 | Lost Baggage Service | — | — | — | — | — | The product name is Lost Baggage Service | Serviço de extravio de bagagem |
 | lounge | — | — | — | — | — | Let's keep "lounge" only | sala VIP |
 | low-cost airline | — | — | — | — | — | — | companhia aérea de baixo custo |
